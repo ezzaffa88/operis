@@ -13,11 +13,22 @@
         <artifactId>spring-boot-starter-parent</artifactId>
         <version>3.2.6</version>
     </parent>
-    <modules></modules>
+    <modules>
+        <module>operis-project</module>
+        <module>operis-project/operis-project-core</module>
+        <module>operis-project/operis-project-service</module>
+    </modules>
     <properties>
         <maven.compiler.source>22</maven.compiler.source>
         <maven.compiler.target>22</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
+    <dependencies>
+        <dependency>
+            <groupId>operis.com</groupId>
+            <artifactId>operis-project-core</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+    </dependencies>
 
 </project>
